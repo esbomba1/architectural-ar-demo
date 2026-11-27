@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>	Architectural AR Demo</title>
+
+<!-- Google Model Viewer -->
+<script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js">
+</script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            text-align: center;
+        }
+
+        header {
+            background-color: #005695;
+            color: white;
+            padding: 24px;
+        }
+
+        main {
+            padding: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Architectural AR</h1>
+        <p>Architectural Visualization</p>
+    </header>
+
+    
+<main>
+    <h2>Mobile AR Test</h2>
+    <p>Augmented Reality Prototype</p>
+
+    
+<model-viewer
+    src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+    ios-src="https://modelviewer.dev/shared-assets/models/Astronaut.usdz"
+    alt="Non-confidential 3D test model"
+    camera-controls
+    auto-rotate
+    shadow-intensity="1"
+    ar
+    ar-modes="scene-viewer quick-look webxr"
+    ar-placement="floor"
+    style="width: 100%; height: 500px;">
+</model-viewer>
+
+<div style="
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: left;
+    line-height: 1.6;">
+
+    <h3 style="color: #005695; margin-top: 0;">
+        How to Explore
+    </h3>
+
+    <p><strong>3D View:</strong> Drag to rotate and pinch or scroll to zoom.</p>
+
+    <p><strong>Augmented Reality:</strong></p>
+
+    <ol>
+        <li>Tap View in AR on a compatible smartphone.</li>
+        <li>Slowly move your phone to detect a flat surface.</li>
+        <li>Follow the on-screen placement instructions.</li>
+        <li>Walk around the model to explore different perspectives.</li>
+        <li>Resize or reposition the model where supported.</li>
+    </ol>
+
+    <p style="font-size: 13px; color: #666;">
+        AR availability depends on your device and browser.
+        Interactive 3D viewing is available on supported browsers.
+    </p>
+
+</div>
+
+
+</main>
+
+
+</body>
+</html>
