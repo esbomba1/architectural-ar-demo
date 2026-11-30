@@ -19,15 +19,31 @@
             text-align: center;
         }
 
-        header {
-            background-color: #005695;
-            color: white;
-            padding: 24px;
-        }
+header {
+    background-color: #005695;
+    color: white;
+    padding: 14px;
+}
 
-        main {
-            padding: 30px;
-        }
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+       main {
+    padding: 12px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+model-viewer {
+    background: linear-gradient(180deg, #ffffff 0%, #e8edf2 100%);
+    border-radius: 16px;
+    overflow: hidden;
+}
     </style>
 </head>
 
@@ -49,12 +65,15 @@
 src="MetroL AR.glb"
 alt="Metro L Architectural Model"
     camera-controls
+    camera-orbit="45deg 65deg 105%"
     auto-rotate
+    loading="eager"
+reveal="auto"
     shadow-intensity="1"
     ar
     ar-modes="webxr scene-viewer quick-look"
     ar-placement="floor"
-    style="width: 100%; height: 500px;">
+    style="width: 100%; height: 65vh; min-height: 300px; max-height: 800px;">
 
     <button slot="ar-button" style="
         background-color: #005695;
